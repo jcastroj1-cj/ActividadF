@@ -1,0 +1,9 @@
+com\actividadf\app\infrastructure\persistence\Usuario$UsuarioBuilder.class
+com\actividadf\app\infrastructure\persistence\Usuario.class
+com\actividadf\app\infrastructure\rest\UsuarioRest.class
+com\actividadf\app\ActividadFApplication.class
+com\actividadf\app\infrastructure\persistence\Gasto$GastoBuilder.class
+com\actividadf\app\infrastructure\persistence\GastoRepository.class
+com\actividadf\app\infrastructure\rest\GastoRest.class
+com\actividadf\app\infrastructure\persistence\Gasto.class
+com\actividadf\app\infrastructure\persistence\UsuarioRepository.class
